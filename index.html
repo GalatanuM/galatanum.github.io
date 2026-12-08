@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marco-Ionuț Gălățanu is an embedded software and firmware engineer in Iași, Romania. Explore his work in motor control, real-time firmware, and robotics.">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>Marco-Ionuț Gălățanu | Embedded Software &amp; Firmware</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="Marco-Ionuț Gălățanu, home"><span class="brand-mark" aria-hidden="true">MG</span><span class="brand-name">Marco Gălățanu</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-label"><span class="label-rule" aria-hidden="true"></span>Embedded software &amp; firmware</p>
+        <h1 id="hero-title">Marco-Ionuț<span>Gălățanu<span class="name-dot" aria-hidden="true">.</span></span></h1>
+        <p class="hero-intro">I write firmware for hardware you can put on a bench, from a motor-driven racing wheel to connected sensors and controllers.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button secondary" href="https://github.com/GalatanuM">GitHub</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <div class="photo-frame"><img src="portrait.jpg" width="960" height="960" alt="Portrait of Marco-Ionuț Gălățanu" fetchpriority="high"></div>
+        <figcaption><span class="location-icon" aria-hidden="true"></span>Iași, Romania</figcaption>
+      </figure>
+    </section>
+
+    <section class="toolkit" aria-label="Core technical skills">
+      <div class="shell toolkit-inner">
+        <span class="eyebrow">Working with</span>
+        <ul><li>C / C++</li><li>STM32</li><li>Zephyr RTOS</li><li>Python</li><li>CAN</li><li>USB HID</li></ul>
+      </div>
+    </section>
+
+    <section class="shell work section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="label-rule" aria-hidden="true"></span>Selected work</p>
+        <h2 id="work-title">Engineering projects</h2>
+      </div>
+
+      <article class="feature" aria-labelledby="feature-title">
+        <div class="feature-copy">
+          <p class="eyebrow">Bachelor’s thesis</p>
+          <h3 id="feature-title">Direct-drive force-feedback steering wheel</h3>
+          <p>A racing simulator wheel built around an STM32F405. I implemented BLDC motor control, exposed force effects over USB, and designed and 3D-printed the mechanical components.</p>
+          <ul class="tags" aria-label="Technologies"><li>STM32F405</li><li>C++</li><li>USB HID / PID</li><li>ODESC v4.2</li></ul>
+        </div>
+        <figure class="feature-figure">
+          <img src="direct-drive-wheel.png" width="764" height="641" alt="CAD model of the direct-drive wheel, showing the rim, motor assembly, and controller mount" loading="lazy">
+          <figcaption><span>Mechanical assembly · CAD</span><span>20 kHz control loop</span></figcaption>
+        </figure>
+        <details class="feature-details">
+          <summary>Read the project notes</summary>
+          <dl>
+            <div><dt>Motor control</dt><dd>I implemented field-oriented control in C++ with a 20 kHz loop and integrated a magnetic encoder for position feedback.</dd></div>
+            <div><dt>Host compatibility</dt><dd>A custom USB HID descriptor with Physical Interface Device support exposed spring, damper and constant-force effects on Windows and Linux.</dd></div>
+            <div><dt>Bench to simulator</dt><dd>I integrated Hall-effect pedals and a gear shifter, then validated the complete plug-and-play system in Assetto Corsa.</dd></div>
+          </dl>
+        </details>
+      </article>
+
+      <div class="project-grid">
+        <article class="project">
+          <p class="eyebrow">Real-time systems</p>
+          <h3>Wireless sim-racing wheel</h3>
+          <p>A separate STM32WB55 controller that sends gamepad input over Bluetooth LE and receives SimHub telemetry for its onboard display.</p>
+          <ul class="tags" aria-label="Technologies"><li>Zephyr</li><li>BLE HID</li><li>Python</li></ul>
+          <details><summary>Implementation details</summary><p>The firmware reads analog axes and buttons, combines dual-clutch inputs, and displays RTOS diagnostics. A Python bridge forwards SimHub data over BLE.</p></details>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Robotics &amp; vision</p>
+          <h3>NAO robot chess referee</h3>
+          <p>A robot that observes moves with its camera, checks them against chess rules, and gives spoken feedback.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>TCP</li></ul>
+          <details><summary>Implementation details</summary><p>A Python 2.7 service uses NAOqi to capture images and speak. A separate Python 3 and OpenCV client retrieves those images over TCP and interprets changes on the board.</p></details>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Microcontroller systems</p>
+          <h3>Line-following robot</h3>
+          <p>A Raspberry Pi Pico robot that follows a track with infrared sensors and exchanges messages over Bluetooth and infrared.</p>
+          <ul class="tags" aria-label="Technologies"><li>MicroPython</li><li>RP2040</li><li>HC-05</li></ul>
+          <details><summary>Implementation details</summary><p>In this team project, I assembled the circuit, drew the technical diagrams, and worked on line sensing and Bluetooth communication.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience" aria-labelledby="experience-title">
+      <div class="shell experience-grid">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="label-rule" aria-hidden="true"></span>Background</p>
+          <h2 id="experience-title">Experience &amp; education</h2>
+          <p>I’m pursuing an MSc in Embedded Computing at the Gheorghe Asachi Technical University of Iași, where I also earned my bachelor’s degree in Computer Engineering.</p>
+        </div>
+        <div class="roles">
+          <article class="role">
+            <p class="role-date">Mar 2026 – present</p>
+            <h3>Research Assistant</h3>
+            <p class="role-org">IPCEI MobilityScope · TUIASI / NXP research partnership</p>
+            <p>I contribute to research on high-precision data acquisition for vehicle positioning and onboard sensor analysis.</p>
+          </article>
+          <article class="role">
+            <p class="role-date">Oct 2025 – present</p>
+            <h3>Laboratory Instructor</h3>
+            <p class="role-org">Gheorghe Asachi Technical University of Iași · External collaborator</p>
+            <p>I teach microprocessor systems and data acquisition, with hands-on work in sensor interfacing, C and MicroPython, and UART, I²C, and SPI.</p>
+          </article>
+          <article class="role">
+            <p class="role-date">Jun – Sep 2024</p>
+            <h3>Warranty Return Center Intern</h3>
+            <p class="role-org">Vitesco Technologies</p>
+            <p>I bench-tested returned inverters, converters, and battery management systems and correlated CANalyzer diagnostics with physical faults.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell contact section" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow"><span class="label-rule" aria-hidden="true"></span>Contact</p>
+        <h2 id="contact-title">Let’s talk firmware.</h2>
+        <p>Get in touch about embedded software roles, hardware projects, or research collaborations.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button primary" href="mailto:galatanu.marco@gmail.com">Email me</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/marco-galatanu-8ba62a29a">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner"><span>Marco-Ionuț Gălățanu</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>
