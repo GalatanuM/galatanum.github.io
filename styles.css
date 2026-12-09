@@ -90,6 +90,7 @@ summary:hover { text-decoration: underline; text-underline-offset: .25rem; }
 .project h3 { margin-top: .65rem; font-size: clamp(1.38rem, 2.3vw, 2rem); line-height: 1.15; letter-spacing: -.045em; }
 .project p:not(.eyebrow) { margin-top: .65rem; color: var(--muted); }
 .project .tags { margin-top: auto; padding-block: 1rem; }
+.project .source-link { align-self: flex-start; min-height: 2.75rem; margin-bottom: 1rem; }
 .project details { border-top: 1px solid var(--line); }
 .project details p:not(.eyebrow) { margin-top: 0; padding-bottom: .95rem; }
 
