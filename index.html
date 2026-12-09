@@ -57,7 +57,8 @@
           <p class="eyebrow">Bachelor’s thesis</p>
           <h3 id="feature-title">Direct-drive force-feedback steering wheel</h3>
           <p>A racing simulator wheel built around an STM32F405. I implemented BLDC motor control, exposed force effects over USB, and designed and 3D-printed the mechanical components.</p>
-          <ul class="tags" aria-label="Technologies"><li>STM32F405</li><li>C++</li><li>USB HID / PID</li><li>ODESC v4.2</li></ul>
+          <ul class="tags" aria-label="Technologies"><li>STM32F405</li><li>C</li><li>USB HID / PID</li><li>ODESC v4.2</li></ul>
+          <a class="button source-link" href="https://github.com/GalatanuM/direct-drive-force-feedback-wheel">View thesis code on GitHub</a>
         </div>
         <figure class="feature-figure">
           <img src="direct-drive-wheel.png" width="764" height="641" alt="CAD model of the direct-drive wheel, showing the rim, motor assembly, and controller mount" loading="lazy">
@@ -66,7 +67,7 @@
         <details class="feature-details">
           <summary>Read the project notes</summary>
           <dl>
-            <div><dt>Motor control</dt><dd>I implemented field-oriented control in C++ with a 20 kHz loop and integrated a magnetic encoder for position feedback.</dd></div>
+            <div><dt>Motor control</dt><dd>I implemented field-oriented control in C with a 20 kHz loop and integrated a magnetic encoder for position feedback.</dd></div>
             <div><dt>Host compatibility</dt><dd>A custom USB HID descriptor with Physical Interface Device support exposed spring, damper and constant-force effects on Windows and Linux.</dd></div>
             <div><dt>Bench to simulator</dt><dd>I integrated Hall-effect pedals and a gear shifter, then validated the complete plug-and-play system in Assetto Corsa.</dd></div>
           </dl>

@@ -69,6 +69,8 @@ h2 { margin-top: .55rem; font-size: clamp(2.4rem, 4.6vw, 4.5rem); font-weight: 7
 .tags { display: flex; flex-wrap: wrap; gap: .42rem; margin: 1.15rem 0 0; }
 .tags li { border: 1px solid #dfe3ef; border-radius: .25rem; padding: .15rem .5rem; color: #313e77; background: #f0f3ff; font: 600 .875rem/1.5 var(--mono); }
 .feature .tags li { color: #eef0ff; background: #252e54; border-color: #434d73; }
+.feature .source-link { margin-top: 1.25rem; border-color: #8995c2; }
+.feature .source-link:hover { border-color: #e8edff; background: #e8edff; color: #171e41; }
 .feature-figure { overflow: hidden; border: 1px solid #46527e; border-radius: .3rem; background: #232e57; }
 .feature-figure img { width: 100%; height: auto; max-height: 23rem; padding: 1rem; background: #fdfdfd; object-fit: contain; }
 .feature-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding: .65rem .85rem; color: #e2e8ff; font: 550 .875rem/1.5 var(--mono); }
