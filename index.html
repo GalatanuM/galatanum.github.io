@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#f6f7f2">
   <title>Marco-Ionuț Gălățanu | Embedded Software &amp; Firmware</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="motion.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,16 +26,35 @@
   <main id="main">
     <section class="shell hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow hero-label"><span class="label-rule" aria-hidden="true"></span>Embedded software &amp; firmware</p>
-        <h1 id="hero-title">Marco-Ionuț<span>Gălățanu<span class="name-dot" aria-hidden="true">.</span></span></h1>
+        <p class="eyebrow hero-label">
+          <svg class="signal" viewBox="0 0 46 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M0 16h10V4h12v12h12V4h12"/>
+            <path class="pulse" d="M0 16h10V4h12v12h12V4h12"/>
+          </svg>
+          Embedded software &amp; firmware
+        </p>
+        <h1 id="hero-title"><span>Marco-Ionuț</span> <span class="surname">Gălățanu<span class="name-dot" aria-hidden="true">.</span></span></h1>
         <p class="hero-intro">I write firmware for hardware you can put on a bench, from a motor-driven racing wheel to connected sensors and controllers.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button primary" href="#work">Explore my work
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M10 2v15m-6-6 6 6 6-6"/>
+            </svg>
+          </a>
           <a class="button secondary" href="https://github.com/GalatanuM">GitHub</a>
           <a class="button secondary" href="marco-ionut-galatanu-cv.pdf" download>Download CV (PDF)</a>
         </div>
       </div>
       <figure class="hero-photo">
+        <svg class="traces" viewBox="0 0 600 490" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M9 200h21l34 34h40M32 279h72M340 72V48l32-32h63M401 72V38h57M508 317h46l28-28v-50M508 338h52l29 29"/>
+          <path class="pulse" d="M9 200h21l34 34h40M340 72V48l32-32h63M508 317h46l28-28v-50"/>
+          <g fill="currentColor" stroke="none">
+            <circle cx="9" cy="200" r="4"/><circle cx="32" cy="279" r="4"/>
+            <circle cx="435" cy="16" r="4"/><circle cx="458" cy="38" r="4"/>
+            <circle cx="582" cy="239" r="4"/><circle cx="589" cy="367" r="4"/>
+          </g>
+        </svg>
         <div class="photo-frame"><img src="portrait.jpg" width="960" height="960" alt="Portrait of Marco-Ionuț Gălățanu" fetchpriority="high"></div>
         <figcaption><span class="location-icon" aria-hidden="true"></span>Iași, Romania</figcaption>
       </figure>
@@ -43,7 +63,15 @@
     <section class="toolkit" aria-label="Core technical skills">
       <div class="shell toolkit-inner">
         <span class="eyebrow">Working with</span>
-        <ul><li>C / C++</li><li>STM32</li><li>Zephyr RTOS</li><li>Python</li><li>CAN</li><li>USB HID</li></ul>
+        <div class="skills">
+          <ul><li>C / C++</li><li>STM32</li><li>Zephyr RTOS</li><li>Python</li><li>CAN</li><li>USB HID</li></ul>
+        </div>
+        <button class="motion-control" type="button" aria-label="Pause animations" title="Pause animations" hidden>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path class="pause-icon" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
+            <path class="play-icon" d="M3 1l11 7-11 7z"/>
+          </svg>
+        </button>
       </div>
     </section>
 
