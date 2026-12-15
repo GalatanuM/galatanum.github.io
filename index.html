@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#090e1b" media="(prefers-color-scheme: dark)">
   <title>Marco-Ionuț Gălățanu | Embedded Software &amp; Firmware</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script defer src="motion.js"></script>
 </head>
 <body id="top">
@@ -43,7 +43,7 @@
               <path d="M10 2v15m-6-6 6 6 6-6"/>
             </svg>
           </a>
-          <a class="button secondary" href="https://github.com/GalatanuM">GitHub</a>
+          <a class="button secondary" href="https://github.com/GalatanuM" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">GitHub <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="marco-ionut-galatanu-cv.pdf" target="_blank" rel="noopener" aria-label="View CV (PDF, opens in a new tab)">View CV (PDF) <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -89,7 +89,7 @@
           <h3 id="feature-title">Direct-drive force-feedback steering wheel</h3>
           <p>A racing simulator wheel built around an STM32F405. I implemented BLDC motor control, exposed force effects over USB, and designed and 3D-printed the mechanical components.</p>
           <ul class="tags" aria-label="Technologies"><li>STM32F405</li><li>C</li><li>USB HID / PID</li><li>ODESC v4.2</li></ul>
-          <a class="button source-link" href="https://github.com/GalatanuM/direct-drive-force-feedback-wheel">View thesis code on GitHub</a>
+          <a class="button source-link" href="https://github.com/GalatanuM/direct-drive-force-feedback-wheel" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub, direct-drive wheel thesis (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
         </div>
         <figure class="feature-figure">
           <img src="direct-drive-wheel.png" width="764" height="641" alt="CAD model of the direct-drive wheel, showing the rim, motor assembly, and controller mount" loading="lazy">
@@ -105,29 +105,32 @@
         </details>
       </article>
 
-      <div class="project-grid">
+      <div class="project-grid hardware-grid">
         <article class="project">
+          <img class="project-preview" src="wheel-dashboard.svg" width="960" height="750" loading="lazy" alt="Illustration of the wireless wheel dashboard with sample telemetry showing fifth gear, 186 km/h and 7,650 RPM">
           <p class="eyebrow">Real-time systems</p>
           <h3>Wireless sim-racing wheel</h3>
           <p>A separate STM32WB55 controller that sends gamepad input over Bluetooth LE and receives SimHub telemetry for its onboard display.</p>
           <ul class="tags" aria-label="Technologies"><li>Zephyr</li><li>BLE HID</li><li>Python</li></ul>
-          <a class="button secondary source-link" href="https://github.com/GalatanuM/wireless-sim-racing-wheel" aria-label="View wireless sim-racing wheel code on GitHub">View code on GitHub</a>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/wireless-sim-racing-wheel" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub, wireless sim-racing wheel (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
           <details><summary>Implementation details</summary><p>The firmware reads analog axes and buttons, combines dual-clutch inputs, and displays RTOS diagnostics. A Python bridge forwards SimHub data over BLE.</p></details>
         </article>
         <article class="project">
+          <img class="project-preview" src="nao-chessboard.png" width="1280" height="960" loading="lazy" alt="NAO’s camera view of the chessboard after White moved a pawn from e2 to e4">
           <p class="eyebrow">Robotics &amp; vision</p>
           <h3>NAO robot chess referee</h3>
           <p>A robot that observes moves with its camera, checks them against chess rules, and gives spoken feedback.</p>
           <ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>TCP</li></ul>
-          <a class="button secondary source-link" href="https://github.com/GalatanuM/nao-chess-referee" aria-label="View NAO chess referee code on GitHub">View code on GitHub</a>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/nao-chess-referee" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub, NAO chess referee (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
           <details><summary>Implementation details</summary><p>A Python 2.7 service uses NAOqi to capture images and speak. A Python 3 client uses OpenCV to identify changed squares and checks them against legal moves. You can replay a game using the recorded camera frames.</p></details>
         </article>
         <article class="project">
+          <img class="project-preview robot-photo" src="pico-line-follower.png" width="503" height="543" loading="lazy" alt="Assembled two-wheel Pico robot with its infrared sensor mounted below the circuit board">
           <p class="eyebrow">Microcontroller systems</p>
           <h3>Line-following robot</h3>
           <p>A Raspberry Pi Pico robot that follows a track with infrared sensors and exchanges messages over Bluetooth and infrared.</p>
           <ul class="tags" aria-label="Technologies"><li>MicroPython</li><li>RP2040</li><li>HC-05</li></ul>
-          <a class="button secondary source-link" href="https://github.com/GalatanuM/pico-line-follower" aria-label="View line-following robot code on GitHub">View code on GitHub</a>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/pico-line-follower" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub, line-following robot (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
           <details><summary>Implementation details</summary><p>In this team project, I assembled the circuit, drew the technical diagrams, and worked on line sensing and Bluetooth communication.</p></details>
         </article>
       </div>
@@ -139,7 +142,7 @@
           <h3>Aranara Flower Garden</h3>
           <p>A four-level Java puzzle game. Each planted tile blocks the way back, so players have to plan a route to the exit before time runs out.</p>
           <ul class="tags" aria-label="Technologies"><li>Java</li><li>Java2D</li><li>SQLite</li></ul>
-          <a class="button secondary source-link" href="https://github.com/GalatanuM/aranara-flower-garden" aria-label="View Aranara Flower Garden code on GitHub">View code on GitHub</a>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/aranara-flower-garden" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub, Aranara Flower Garden (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
           <details><summary>Implementation details</summary><p>The game loop handles keyboard input, tile collisions and animation. SQLite stores checkpoint data and high scores. Maven packages the maps and artwork into a runnable JAR.</p></details>
         </article>
         <article class="project">
@@ -148,7 +151,7 @@
           <h3>Parking reservations</h3>
           <p>A desktop app for finding and booking parking spaces. Drivers can check availability, reserve a space and manage their bookings.</p>
           <ul class="tags" aria-label="Technologies"><li>Python</li><li>PySide6</li><li>SQLite</li></ul>
-          <a class="button secondary source-link" href="https://github.com/GalatanuM/parking-reservations" aria-label="View parking reservations code on GitHub">View code on GitHub</a>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/parking-reservations" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub, parking reservations (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
           <details><summary>Implementation details</summary><p>A SQLite trigger checks for overlapping reservations when a booking is saved. The demo uses an in-memory database with 100 spaces and sample bookings.</p></details>
         </article>
       </div>
