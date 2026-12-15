@@ -89,14 +89,37 @@
           <h3>NAO robot chess referee</h3>
           <p>A robot that observes moves with its camera, checks them against chess rules, and gives spoken feedback.</p>
           <ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>TCP</li></ul>
-          <details><summary>Implementation details</summary><p>A Python 2.7 service uses NAOqi to capture images and speak. A separate Python 3 and OpenCV client retrieves those images over TCP and interprets changes on the board.</p></details>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/nao-chess-referee" aria-label="View NAO chess referee code on GitHub">View code on GitHub</a>
+          <details><summary>Implementation details</summary><p>A Python 2.7 service uses NAOqi to capture images and speak. A Python 3 client uses OpenCV to identify changed squares and checks them against legal moves. You can replay a game using the recorded camera frames.</p></details>
         </article>
         <article class="project">
           <p class="eyebrow">Microcontroller systems</p>
           <h3>Line-following robot</h3>
           <p>A Raspberry Pi Pico robot that follows a track with infrared sensors and exchanges messages over Bluetooth and infrared.</p>
           <ul class="tags" aria-label="Technologies"><li>MicroPython</li><li>RP2040</li><li>HC-05</li></ul>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/pico-line-follower" aria-label="View line-following robot code on GitHub">View code on GitHub</a>
           <details><summary>Implementation details</summary><p>In this team project, I assembled the circuit, drew the technical diagrams, and worked on line sensing and Bluetooth communication.</p></details>
+        </article>
+      </div>
+
+      <div class="project-grid software-grid">
+        <article class="project">
+          <img class="project-preview" src="flower-garden.png" width="1024" height="720" loading="lazy" alt="The first garden puzzle, with a path of soil winding around trees and water">
+          <p class="eyebrow">Game development</p>
+          <h3>Aranara Flower Garden</h3>
+          <p>A four-level Java puzzle game. Each planted tile blocks the way back, so players have to plan a route to the exit before time runs out.</p>
+          <ul class="tags" aria-label="Technologies"><li>Java</li><li>Java2D</li><li>SQLite</li></ul>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/aranara-flower-garden" aria-label="View Aranara Flower Garden code on GitHub">View code on GitHub</a>
+          <details><summary>Implementation details</summary><p>The game loop handles keyboard input, tile collisions and animation. SQLite stores checkpoint data and high scores. Maven packages the maps and artwork into a runnable JAR.</p></details>
+        </article>
+        <article class="project">
+          <img class="project-preview" src="parking-reservations.png" width="1020" height="715" loading="lazy" alt="Desktop parking app with space 37 selected in a grid of 100 parking spaces">
+          <p class="eyebrow">Desktop software</p>
+          <h3>Parking reservations</h3>
+          <p>A desktop app for finding and booking parking spaces. Drivers can check availability, reserve a space and manage their bookings.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>PySide6</li><li>SQLite</li></ul>
+          <a class="button secondary source-link" href="https://github.com/GalatanuM/parking-reservations" aria-label="View parking reservations code on GitHub">View code on GitHub</a>
+          <details><summary>Implementation details</summary><p>A SQLite trigger checks for overlapping reservations when a booking is saved. The demo uses an in-memory database with 100 spaces and sample bookings.</p></details>
         </article>
       </div>
     </section>
